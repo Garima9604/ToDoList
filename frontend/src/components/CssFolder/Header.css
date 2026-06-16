@@ -1,0 +1,136 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    width: 100%;
+}
+
+.header-left h1 {
+    color: #090909;
+    font-size: 42px;
+}
+
+.header-left p {
+    margin-top: 10px;
+    color: #6b7280;
+    font-size: 18px;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-bar {
+    width: 320px;
+    padding: 14px 20px;
+
+    border: none;
+    border-radius: 30px;
+
+    outline: none;
+
+    background: white;
+}
+
+.profile {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: white;
+
+    font-size: 24px;
+}
+
+.profile-wrapper {
+    position: relative;
+}
+
+.profile {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: white;
+
+    font-size: 24px;
+
+    cursor: pointer;
+}
+
+.profile-dropdown {
+    position: absolute;
+
+    top: 60px;
+    right: 0;
+
+    width: 240px;
+
+    background: white;
+
+    border-radius: 16px;
+
+    padding: 15px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+
+    z-index: 1000;
+}
+
+.dropdown-user {
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+
+    border-bottom: 1px solid #eee;
+}
+
+.dropdown-user strong {
+    color: #333;
+}
+
+.dropdown-user span {
+    font-size: 13px;
+    color: #777;
+    margin-top: 4px;
+}
+
+.dropdown-btn {
+    width: 100%;
+
+    border: none;
+    background: none;
+
+    text-align: left;
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+}
+
+.dropdown-btn:hover {
+    background: #f4f0ff;
+}
+
+.logout-btn {
+    color: #e74c3c;
+}

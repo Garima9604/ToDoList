@@ -1,0 +1,68 @@
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(4px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 999;
+}
+
+.delete-modal {
+
+    width: 420px;
+
+    background: #fff;
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.delete-modal h2 {
+    margin-bottom: 15px;
+}
+
+.delete-modal p {
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.delete-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.delete-confirm-btn {
+    border: none;
+
+    background: #ff6b6b;
+    color: white;
+
+    padding: 12px 25px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+}
+
+.cancel-btn {
+    border: 1px solid #ddd;
+
+    background: white;
+
+    padding: 12px 25px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+}

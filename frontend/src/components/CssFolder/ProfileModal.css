@@ -1,0 +1,55 @@
+.profile-modal {
+    width: 450px;
+
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 30px;
+
+    position: relative;
+}
+
+.profile-modal h2 {
+    text-align: center;
+
+    margin-bottom: 20px;
+}
+
+.profile-avatar {
+    width: 90px;
+    height: 90px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    background: #8e5be8;
+
+    color: white;
+
+    font-size: 36px;
+    font-weight: bold;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.save-profile-btn {
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #8e5be8;
+
+    color: white;
+
+    cursor: pointer;
+
+    margin-top: 15px;
+}
